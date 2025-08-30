@@ -1,0 +1,22 @@
+flutter_native_splash:
+  color: "#F2FEFF"
+  image: assets/Images/lightsplash.png
+  branding: assets/Images/brandingnews.png
+  branding_bottom_padding: 24
+
+  color_dark: "#2C2C2C"
+  image_dark: assets/Images/splashdarknews.png
+  branding_dark: assets/Images/brandingnews.png
+
+  android_12:
+    color: "#F2FEFF"
+    image: assets/Images/lightsplash.png
+    branding: assets/Images/brandingnews.png
+    color_dark: "#2C2C2C"
+    image_dark: assets/Images/splashdarknews.png
+    branding_dark: assets/Images/brandingnews.png
+    branding_bottom_padding: 24
+  android: true
+  ios: true
+  web: false
+  fullscreen: true
